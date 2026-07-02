@@ -134,5 +134,6 @@ output application/json
 } as Object {encoding: "UTF-8", mediaType: "application/json"}]]></ee:set-payload>
             </ee:message>
         </ee:transform>
+		<set-payload value="#[payload]" doc:name="Set Payload" doc:id="1afadec1-1a33-49d7-950e-4eee0de6e1a3" />
     </flow>
 </mule>
