@@ -1,0 +1,22 @@
+#%RAML 1.0
+title: saifirst
+
+/sai:
+  post:
+    body:
+      application/json:
+        example:
+          {
+            "id":1,
+            "name":"sai",
+            "village":"ygam"
+          }
+    responses:
+            200:
+              body:
+               application/json:
+                    example:
+                      { 
+                        "status":"done"
+                      }
+                                   
